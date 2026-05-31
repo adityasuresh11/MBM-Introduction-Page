@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #eaf2f8;
+    color: #1b1b1b;
+    margin: 30px;
+}
+
+h1, h2, h3, h4, h5, h6, p, ul, table {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+ul {
+    padding-left: 40px;
+}
+h1 {
+    color: #0b3d91;
+    font-size: 36px;
+}
+
+h2 {
+    color: #145a32;
+    font-size: 28px;
+}
+
+h3 {
+    color: #7d3c98;
+    font-size: 22px;
+}
+h4 {
+    color: darkred;
+    font-size: 22px;
+}
+h5 {
+    color: darkorange;
+    font-size: 22px;
+}
+h6 {
+    color: darkolivegreen;
+    font-size: 22px;
+}
+p, li, td, th {
+    font-size: 16px;
+}
+.intro {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.intro img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+@media (max-width: 700px) {
+
+    .intro {
+        flex-direction: column;
+    }
+
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 10px;
+}
+
+th {
+    background-color: #d5dbdb;
+}
+
+a {
+    color: #0b3d91;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #b03a2e;
+}
